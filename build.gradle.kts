@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.2.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.1.build.+")
     compileOnly("net.luckperms:api:5.4")
 }
 
@@ -29,7 +29,7 @@ bukkit {
     name = "SleepPlugin"
     version = "1.0.4"
     description = "A plugin that lets a configurable percentage of online players (default half) skip the night"
-    apiVersion = "26.1"
+    apiVersion = "26.4"
     author = "NovaDAndrew" //Puer33 minecraft nickname
     softDepend = listOf("LuckPerms")
     

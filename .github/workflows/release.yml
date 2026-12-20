@@ -58,7 +58,7 @@ jobs:
           3. Restart the server
           
           ## Requirements
-          - Minecraft: 26.x
+          - Minecraft: 26.4–26.4.1
           - Server: Paper (or compatible)
           - Java: 25+
         draft: false
