@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Modrinth](https://img.shields.io/modrinth/dt/sleep-plugin?label=Modrinth&logo=modrinth)](https://modrinth.com/plugin/sleep-plugin)
 
-Minecraft Paper plugin for enhanced sleep mechanics - skip the night when a configurable percentage of online players (default half) are sleeping. Available for Minecraft 1.21.x and 26.x.
+Minecraft Paper plugin for enhanced sleep mechanics - skip the night when a configurable percentage of online players (default half) are sleeping. Available for Minecraft 1.21.x and 26.4–26.4.1.
 
 ## Features
 
@@ -42,9 +42,9 @@ More examples are in the [`examples/`](examples/) folder (annotated `config.yml`
 
 ## Requirements
 
-- Minecraft: 1.21.x or 26.x
+- Minecraft: 1.21.x or 26.4–26.4.1
 - Server: Paper (or compatible)
-- Java: 21+ (for 1.21.x) / 25+ (for 26.x)
+- Java: 21+ (for 1.21.x) / 25+ (for 26.4–26.4.1)
 
 ## Installation
 

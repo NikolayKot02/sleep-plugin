@@ -29,7 +29,7 @@ bukkit {
     name = "SleepPlugin"
     version = "1.0.4"
     description = "A plugin that lets a configurable percentage of online players (default half) skip the night"
-    apiVersion = "26.1"
+    apiVersion = "26.4"
     author = "NovaDAndrew" //Puer33 minecraft nickname
     softDepend = listOf("LuckPerms")
     

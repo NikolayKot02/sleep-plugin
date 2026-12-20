@@ -39,7 +39,7 @@ The plugin uses GitHub Actions for automated builds and releases.
    - GitHub Actions will automatically build the plugin
    - A GitHub Release will be created with the JAR file
    - Release notes will be extracted from CHANGELOG.md
-   - Release requirements: Minecraft 26.x, Java 25+
+   - Release requirements: Minecraft 26.4–26.4.1, Java 25+
 
 ## Manual Build
 

@@ -1,6 +1,6 @@
 # SleepPlugin
 
-Enhanced sleep mechanics for Minecraft **1.21.x and 26.x**. Instead of everyone having to sleep, only a configurable percentage of online players is needed to skip the night. Works on Paper, Purpur, Spigot and compatible servers.
+Enhanced sleep mechanics for Minecraft **1.21.x and 26.4–26.4.1**. Instead of everyone having to sleep, only a configurable percentage of online players is needed to skip the night. Works on Paper, Purpur, Spigot and compatible servers.
 
 ## Features
 
@@ -20,9 +20,9 @@ Enhanced sleep mechanics for Minecraft **1.21.x and 26.x**. Instead of everyone 
 
 ## Requirements
 
-- Minecraft: 1.21.x or 26.x
+- Minecraft: 1.21.x or 26.4–26.4.1
 - Server: Paper, Purpur, Spigot (or compatible)
-- Java: 21+ (1.21.x) / 25+ (26.x)
+- Java: 21+ (1.21.x) / 25+ (26.4–26.4.1)
 
 ## Installation
 

@@ -3,7 +3,7 @@
 ## Version 1.0.4 (2026-08-06)
 
 ### New Features
-- Added support for Minecraft 26.x (Paper/Purpur/Spigot) and Java 25
+- Added support for Minecraft 26.4–26.4.1 (Paper/Purpur/Spigot) and Java 25
 - Added configurable `sleep-percentage` (per world) - default 50%, clamped to 1-100
 - Added bossbar showing sleep progress (enabled/color/style/title configurable)
 - Added phantom prevention via `spawn_phantoms` game rule (`prevent-phantoms`)
@@ -18,11 +18,11 @@
 - Updated build system to Gradle 9.6.1 with plugin-yml generation
 - Generated `plugin.yml` with command and permission registration
 - `sleep-percentage` keeps at least 1 player always required
-- Release workflow targets Minecraft 26.x / Java 25+
+- Release workflow targets Minecraft 26.4–26.4.1 / Java 25+
 
 ### Technical Changes
 - Compiled against Paper API 26.4.1
-- Raised `api-version` to 26.1
+- Raised `api-version` to 26.4 (minimum supported server: 26.4)
 - `GameRule.getByName` now tries `spawn_phantoms` then `doInsomnia` (legacy) for cross-implementation support
 - Added LuckyPerms API as compileOnly dependency
 - CI build artifacts now named after the plugin version (e.g. `SleepPlugin-1.0.4`)
