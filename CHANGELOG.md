@@ -21,6 +21,7 @@
 - Release workflow targets Minecraft 26.x / Java 25+
 
 ### Technical Changes
+- Compiled against Paper API 26.4.1
 - Raised `api-version` to 26.1
 - `GameRule.getByName` now tries `spawn_phantoms` then `doInsomnia` (legacy) for cross-implementation support
 - Added LuckyPerms API as compileOnly dependency
